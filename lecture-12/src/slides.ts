@@ -29,7 +29,7 @@ export const slides: Slide[] = [
   {
     id: 2,
     layout: "compare",
-    title: "WHERE YA AT?",
+    title: "Where Ya At?",
     items: [],
     images: [],
     notes: "",
@@ -40,7 +40,7 @@ export const slides: Slide[] = [
   {
     id: 3,
     layout: "cloud",
-    title: "YOU MAY HAVE HEARD OF THESE...",
+    title: "You May Have Heard of These...",
     items: [{"text": "Artificial intelligence (AI)", "level": 0}, {"text": "Artificial general intelligence (AGI)", "level": 0}, {"text": "GenAI (generative AI)", "level": 0}, {"text": "Perceptrons, artificial neural networks (ANNs)", "level": 0}, {"text": "Machine learning (ML)", "level": 0}, {"text": "Deep learning", "level": 0}, {"text": "Reinforcement learning (RL)", "level": 0}, {"text": "Diffusion models", "level": 0}, {"text": "Generative adversarial networks (GANs)", "level": 0}, {"text": "Tensors", "level": 0}, {"text": "Transformer models, generative pre-trained transformer (GPT)", "level": 0}, {"text": "Context windows, tokens", "level": 0}, {"text": "Large language models (LLMs)", "level": 0}, {"text": "Agents, agentic AI", "level": 0}, {"text": "Vibe coding", "level": 0}, {"text": "Retrieval augmented generation (RAG)", "level": 0}, {"text": "Model context protocol (MCP)", "level": 0}, {"text": "Tools, tool calls", "level": 0}],
     images: [],
     notes: "",
@@ -49,7 +49,7 @@ export const slides: Slide[] = [
   {
     id: 4,
     layout: "quiz",
-    title: "WHAT WAS INVENTED FIRST?",
+    title: "What Was Invented First?",
     items: [{"text": "Mobile phones", "level": 0}, {"text": "The internet", "level": 0}, {"text": "Artificial intelligence", "level": 0}],
     images: [],
     notes: "",
@@ -58,7 +58,7 @@ export const slides: Slide[] = [
   {
     id: 5,
     layout: "timeline",
-    title: "WHAT WAS INVENTED FIRST?",
+    title: "What Was Invented First?",
     items: [{"text": "1973 Motorola makes first phone call", "level": 0}, {"text": "1969 ARPANET connects first 4 computers", "level": 0}, {"text": "1983 ARPANET changes to TCP/IP standard", "level": 0}, {"text": "1956 Dartmouth Conference (brainstorming on AI)", "level": 0}],
     images: ["/media/image3.webp", "/media/image19.webp", "/media/image11.webp"],
     notes: "1880s (Babbage & Lovelace, thinking machines)\n1950s (cybernetics, information theory, computation, Alan Turing, John McCarthy, Dartmouth Workshop, artificial neural networks)\n1960s (DARPA, natural language, world modeling, perceptrons)\n1974-1980: First AI winter\n1980-87: Expert systems (logical rules, reinforcement learning)\n1990s (Deep Blue)\n2005-2017: Big data, deep learning, AGI\n2017-present: LLMs, transformers, AI boom",
@@ -94,7 +94,7 @@ export const slides: Slide[] = [
   {
     id: 9,
     layout: "image",
-    title: "MANY HYPE CYCLES OF AI",
+    title: "Many Hype Cycles of AI",
     items: [],
     images: ["/media/image10.webp"],
     notes: "AI has gone through several\n\n“General heuristics hype”\nSummer 1 (1950s): cybernetics, info theory, Dartmouth workshop (1956), ANNs, Alan Turing, John McCarthy\nSummer 1 (1960s): DARPA, natural language, world modeling, perceptrons\nAI Winter I (1974-1980): 1970s inflated hype\n\n“Expert systems hype”\nSummer 2 (1980s): Expert systems that can reproduce human decision-making – logical rules, reinforcement learning (“Hard AI”)\nAI Winter II (1987-1993)\n\n“Machine learning hype”\nDeep Blue, Alpha Go\nSummer 3 (2005-2017): Big data, deep learning, ML (data explosion led to improved features learning)\nSummer 3 ( 2017-now): LLMs, transformers, AI boom, AGI",
@@ -103,7 +103,7 @@ export const slides: Slide[] = [
   {
     id: 10,
     layout: "phases",
-    title: "PHASES OF AI",
+    title: "Phases of AI",
     items: [{"text": "1. Symbolic AI (1956-1969): logic programming, cybernetics, connectionism, perceptrons", "level": 0}, {"text": "2. Expert systems (1980-1987): rules-based, focused on structured knowledge bases, deterministic, explainable", "level": 0}, {"text": "3a. Machine learning (1993-2005): statistical models/algorithms, IBM Deep Blue + AlphaGo", "level": 0}, {"text": "3b. Deep learning (2012-present): ImageNet, CNNs, LLMs, generative AI, NLP", "level": 0}, {"text": "1969 Perceptrons had limits -> AI winter #1 (investors pull out)", "level": 0}, {"text": "1987 Expert systems had limits -> AI winter #2 (investors pull out)", "level": 0}, {"text": "2005 Not enough data for ML -> mini-winter, Web 2.0 rises", "level": 0}],
     images: [],
     notes: "Connectionism = mental phenomena modeled as interconnected networks of uniform units (like neurons in a brain)\nSymbolic reasoning = encode human knowledge and logic as explicit symbols, rules, representations that computers can manipulate\nCybernetics = intellectual framework of feedback loops and control, neural networks (analogies between machines and living organisms), information and control\nIdeas got absorbed into AI, robotics, control theory, systems theory, complexity science\nElements of the theory went into systems science",
@@ -121,7 +121,7 @@ export const slides: Slide[] = [
   {
     id: 12,
     layout: "diagram",
-    title: "PERCEPTRONS",
+    title: "Perceptrons",
     items: [{"text": "Perceptron, 1st unit in an artificial neural network", "level": 0}, {"text": "Inspired by biology, modeled by math", "level": 0}, {"text": "Frank Rosenblatt, 1958", "level": 0}],
     images: ["/media/image14.webp", "/media/image20.webp", "/media/image12.webp"],
     notes: "Linear:",
@@ -130,7 +130,7 @@ export const slides: Slide[] = [
   {
     id: 13,
     layout: "bullets",
-    title: "RULE-BASED SYSTEMS",
+    title: "Rule-Based Systems",
     items: [{"text": "Pre-defined rules (IF/THEN logic)", "level": 0}, {"text": "References expert knowledge database", "level": 0}, {"text": "Inference engine applies the rule", "level": 0}, {"text": "Pros: Easily interpretable, transparent", "level": 0}, {"text": "Cons: Inflexible, not enough data, required a ton of manual rule encoding", "level": 0}, {"text": "Note: “If/Then” is interesting book on 1960s early tech company using rule-based algos to simulate a “People Machine” model –– a vintage Cambridge Analytica", "level": 0}],
     images: ["/media/image13.webp", "/media/image23.webp"],
     notes: "Linear:",
@@ -139,7 +139,7 @@ export const slides: Slide[] = [
   {
     id: 14,
     layout: "diagram",
-    title: "MACHINE LEARNING",
+    title: "Machine Learning",
     items: [],
     images: ["/media/image15.webp"],
     notes: "Supervised: input and output features are labeled\nUnsupervised: dataset is unlabeled, goal is to discover hidden relationships\nReinforcement learning: some feedback loop is present, need to optimize a parameter",
@@ -148,7 +148,7 @@ export const slides: Slide[] = [
   {
     id: 15,
     layout: "steps",
-    title: "MACHINE LEARNING",
+    title: "Machine Learning",
     items: [{"text": "All machine-learning algorithms, no matter how different, follow the same basic pattern:", "level": 0}, {"text": "Turn the real world into numbers (feature encoding).", "level": 0}, {"text": "Learn from examples using some internal rule (optimization / pattern-finding).", "level": 0}, {"text": "Store what was learned as parameters or structure (weights, tree splits, cluster centers).", "level": 0}, {"text": "Check if it works on new data (validation/testing).", "level": 0}, {"text": "Some models learn gradually in multiple passes (neural nets); others solve the problem in one go", "level": 0}],
     images: ["/media/image16.webp"],
     notes: "",
@@ -157,7 +157,7 @@ export const slides: Slide[] = [
   {
     id: 16,
     layout: "image",
-    title: "MACHINE LEARNING",
+    title: "Machine Learning",
     items: [{"text": "Github/ml_animated (binary classification model)", "level": 0}],
     images: ["/media/image49.webp"],
     notes: "",
@@ -166,7 +166,7 @@ export const slides: Slide[] = [
   {
     id: 17,
     layout: "diagram",
-    title: "OTHER MACHINE LEARNING ALGORITHMS",
+    title: "Other Machine Learning Algorithms",
     items: [{"text": "Support vector machines are vectors (in N-dimensions) to differentiate points", "level": 0}, {"text": "KNN classifies new points based on proximity to existing classes (still used in maps)", "level": 0}, {"text": "Decision tree algorithms move through a tree to assign the value of the final leaf node", "level": 0}, {"text": "Popular Machine Learning Algorithms", "level": 0}],
     images: ["/media/image18.webp", "/media/image17.webp", "/media/image27.webp"],
     notes: "SVMs get expensive with many features\nhttps://medium.com/data-science/machine-learning-basics-decision-tree-regression-1d73ea003fda \nhttps://medium.com/technology-nineleaps/popular-machine-learning-algorithms-a574e3835ebb",
@@ -184,7 +184,7 @@ export const slides: Slide[] = [
   {
     id: 19,
     layout: "diagram",
-    title: "BIG DATA CHANGES THE GAME (MID-2010s)",
+    title: "Big Data Changes the Game (Mid-2010s)",
     items: [{"text": "VentureBeat, 2/9/2014 (archived)", "level": 0}, {"text": "Pokemon or Big Data quiz, April 2014", "level": 0}],
     images: ["/media/image32.webp", "/media/image26.webp", "/media/image22.webp"],
     notes: "Big data and APIs are shifting problem solving from building new theories to using large digital datasets and automation to predict outcomes. As more data is digitized and input/output is automated, fields from retail to biology can apply synthetic, data-driven methods. This change lets software plus data and automation transform how humans discover and act.\nNot “bad”, but risks of over-relying on synthetic reasoning (data-driven prediction) at the expense of analytic reasoning (theory and first-principles):\n\n- Loss of understanding: Optimizing from past data can sidestep “posited structures and axioms,” yielding results without explaining underlying causes.\n- Path dependence and brittleness: Models trained on historical patterns can entrench biases and fail under regime shifts.\n- Fewer step-change insights: Chasing incremental, “high throughput, low latency” gains may crowd out breakthrough, theory-led advances.\n- Misapplied domains: In areas lacking stable digitized structure, synthetic methods can mislead if we assume laws don’t matter or don’t try to find them.\nQuoted idea: we’re “removing ourselves from the burden of fundamentally unearthing and understanding a structure … and use data from previous events to optimize for future events,” which trades explanation for prediction.",
@@ -202,7 +202,7 @@ export const slides: Slide[] = [
   {
     id: 21,
     layout: "diagram",
-    title: "EMBEDDINGS",
+    title: "Embeddings",
     items: [{"text": "Embeddings extract data features and turn into a vector space for use in ML models", "level": 0}],
     images: ["/media/image28.webp"],
     notes: "Like Word2Vec for NLP/sentiment analysis, ImageNet CNN for computer vision/image classification",
@@ -211,7 +211,7 @@ export const slides: Slide[] = [
   {
     id: 22,
     layout: "bullets",
-    title: "TENSORS & LARGE LANGUAGE MODELS (LLMs)",
+    title: "Tensors & Large Language Models (LLMs)",
     items: [{"text": "Embeddings…", "level": 0}, {"text": "Store tokens (words, subwords, characters) as vectors, capturing semantic/contextual meaning", "level": 0}, {"text": "Data structure is called “tensor” (multi-dimensional arrays of matrices)", "level": 0}, {"text": "Forming a large-language model (LLMs) with these tensors of many tokens", "level": 0}, {"text": "Context windows are the max # of tokens that can be seen at once (use tools like RAG, retrieval-augmented generation, to handle long convos)", "level": 0}],
     images: ["/media/image31.webp", "/media/image29.webp"],
     notes: "",
@@ -229,7 +229,7 @@ export const slides: Slide[] = [
   {
     id: 24,
     layout: "diagram",
-    title: "GENERATING IMAGES",
+    title: "Generating Images",
     items: [{"text": "Generative models: learn the distribution of the training set, can vary by text prompt", "level": 0}, {"text": "Diffusion models: create new data by starting with random noise, adding patterns over time", "level": 0}, {"text": "Noising process", "level": 0}, {"text": "Gaussian blur process (compute running across every pixel 🡪 need for GPUs)", "level": 0}],
     images: ["/media/image30.webp", "/media/image64.webp"],
     notes: "Img2vec uses CNN, diffusion models are different\nImg2vec mostly used for classification (turning images into vector embeddings for similarity, retrieval, classification)\nStable diffusion is meant to create new images from prompts (generating artwork, transforming – not just understanding/representing)",
@@ -238,7 +238,7 @@ export const slides: Slide[] = [
   {
     id: 25,
     layout: "bullets",
-    title: "SCALING LAWS (2020-2022)",
+    title: "Scaling Laws (2020–2022)",
     items: [{"text": "A model gets better in a predictable way as you increase:", "level": 0}, {"text": "Parameters (model size)", "level": 0}, {"text": "Training data", "level": 0}, {"text": "Compute (processing power used to train it)", "level": 0}, {"text": "Result: data center build outs!!", "level": 0}],
     images: ["/media/image37.webp"],
     notes: "In AI, scaling laws are the finding that a model gets better in a smooth, predictable way as you give it more of three things: parameters (model size), training data, and compute (the processing power used to train it).\n\n1/2020: OpenAI (Kaplan et al.) shows error falls predictably, as a power law, with more parameters, data, and compute\nNo plateau in sight\n3/2022: DeepMind’s “Chinchilla” paper finds most big models were undertrained\nFor a fixed compute budget, grow parameters and training tokens together (~20 tokens per parameter)\nWhy it mattered: gave labs and investors a recipe (more compute = predictably better model)\nJustified billion-dollar training runs, GPU orders, and the data center build-out (see hardware, neocloud, bubble slides)\nLimits showing up: the “data wall” (running out of high-quality human text) and diminishing returns",
@@ -247,7 +247,7 @@ export const slides: Slide[] = [
   {
     id: 26,
     layout: "prose",
-    title: "TRAINING VS. INFERENCE",
+    title: "Training vs. Inference",
     items: [],
     paragraphs: ["Training = the build: model learns its weights from data on huge GPU clusters over weeks or months (backpropagation)", "Done once per model version; frontier runs cost hundreds of millions of dollars or more", "Inference = the use: the finished model generates tokens for a prompt", "Every chat message, tool call, and agent step is inference", "Billed per token; latency is something users feel", "2026 impacts:", "reasoning models and agents burn many more tokens per task, so inference is a growing share of demand", "Training favors giant Nvidia GPU clusters; inference also runs on TPUs, custom ASICs, and edge/on-device chips", "Design implication: latency, cost per answer, and “thinking” states are now UX decisions"],
     images: ["/media/image48.webp"],
@@ -257,7 +257,7 @@ export const slides: Slide[] = [
   {
     id: 27,
     layout: "prose",
-    title: "REASONING MODELS & CHAIN OF THOUGHT",
+    title: "Reasoning Models & Chain of Thought",
     items: [],
     paragraphs: ["The idea (2022): Google researchers found that asking a model to write out its steps (\"chain-of-thought\") made it much better at math and logic.", "Built into training (2024): OpenAI's o1 was the first major model trained with reinforcement learning to reason at length before answering, so it uses more compute at answer time to get better results.", "Cheaper and open (2025): China's DeepSeek R1 matched o1-level results at a far lower reported cost and with openly released weights, which set off a sharp Nvidia selloff.", "Now standard: Frontier models come with \"thinking\" modes and adjustable thinking budgets. Being able to plan, check their own work, and backtrack is what makes AI agents possible.", "Caveat: The reasoning a model shows isn't always an accurate record of how it actually reached its answer."],
     images: ["/media/image39.webp", "/media/image40.webp"],
@@ -267,7 +267,7 @@ export const slides: Slide[] = [
   {
     id: 28,
     layout: "prose",
-    title: "MULTIMODAL & WORLD MODELS",
+    title: "Multimodal & World Models",
     items: [],
     paragraphs: ["A world model is an AI's internal simulation of how the world works: objects, space, physics, and cause and effect.", "The five approaches", "LLMs + RLHF (bottom row): GPT-5, Gemini, Claude, Llama, Grok and the rest. The author counts these as \"linguistic\" world models: they learn about the world from text rather than from space and physics.", "Generative 3D worlds (Genie 3, World Labs): Google's Genie 3 builds navigable 3D worlds frame by frame. That's why its arrow comes out of the Gemini box. Fei-Fei Li's World Labs creates 3D worlds from text or images, but the author notes they're static and lack built-in object physics.", "Active inference (Verses / Karl Friston): This approach represents scenes as compositions of objects and uses active inference to model how those objects behave and to plan actions.", "Non-generative (Yann LeCun's AMI): A predictive architecture called JEPA. It doesn't generate images or words. It learns to predict abstract representations of what happens next. It's the only camp on the \"non-generative\" side, which is why it sits apart in pink.", "Neuro-symbolic (left): This combines neural networks with explicit symbols and categories (the \"ontology\" in the sketch). The article says it's the least developed and least emphasized of the five", "Source: https://themesis.com/2026/01/07/world-models-five-competing-approaches/"],
     images: ["/media/image42.webp"],
@@ -277,7 +277,7 @@ export const slides: Slide[] = [
   {
     id: 29,
     layout: "diagram",
-    title: "CONTINUING THE AUGMENTATION VS. AUTOMATION DEBATE",
+    title: "Continuing the Augmentation vs. Automation Debate",
     items: [{"text": "Intelligence augmentation (IA) vs. artificial intelligence (AI)", "level": 0}, {"text": "Engelbart’s goal: augment human intelligence with tools like mouse, hypertext, networked collaboration", "level": 0}],
     images: ["/media/image70.webp", "/media/image44.webp"],
     notes: "Image source: https://blog.tobiaszwingmann.com/p/ai-augmentation-vs-ai-automation \nIA: Douglas Engelbart, Vannevar Bush, JCR Licklider, Steve Jobs\nAI: Minsky, John McCarthy, etc",
@@ -286,7 +286,7 @@ export const slides: Slide[] = [
   {
     id: 30,
     layout: "bullets",
-    title: "AGENTIC AI, MCP, & TOOL CALLS",
+    title: "Agentic AI, MCP, & Tool Calls",
     items: [{"text": "AI agents build on an LLM to incorporate multi-step planning, goal-oriented behavior, memory, and reasoning to execute tasks 🡪 autonomous, adaptive system", "level": 0}, {"text": "Tools and tool calls are specialized functions/API endpoints that an agent can reference to accomplish something (e.g. getting the weather, booking meetings, etc)", "level": 0}, {"text": "MCP (model context protocol) acts like an API layer for agents to interact with available software endpoints (e.g. Cursor agent using Figma MCP can see our design layers)", "level": 0}, {"text": "1 AI interaction could have many tool calls.", "level": 0}, {"text": "MCP servers are easy to set up in Cursor, Figma, Chrome, Notion, etc", "level": 0}],
     images: ["/media/image35.webp", "/media/image38.webp", "/media/image36.webp"],
     notes: "Image source: https://blog.tobiaszwingmann.com/p/ai-augmentation-vs-ai-automation \nIA: Douglas Engelbart, Vannevar Bush, JCR Licklider, Steve Jobs\nAI: Minsky",
@@ -295,7 +295,7 @@ export const slides: Slide[] = [
   {
     id: 31,
     layout: "prose",
-    title: "CLOUD AGENTS: WORK THAT RUNS WITHOUT YOU (2025-2026)",
+    title: "Cloud Agents: Work That Runs Without You (2025–2026)",
     items: [],
     paragraphs: ["Local agent: runs on your laptop, in your editor or terminal, while you watch", "Cloud agent: the same kind of agent runs on a remote sandbox VM", "Hand it a task (from your phone, Slack, or a GitHub issue), close the laptop, come back to a branch or pull request", "The field: Cursor Cloud Agents (formerly Background Agents), Claude Code on the web, OpenAI Codex cloud, GitHub Copilot’s cloud agent", "What changed: many agents in parallel, tasks that run for hours, isolated environments, screenshots or video of the agent’s work for review", "Human role shifts from pair programmer to manager and reviewer: delegate, review, approve, merge", "Orchestration tools now coordinate fleets of agents", "Open questions: token costs, sandbox and credential security, the review bottleneck, lock-in (Claude Code cloud runs only Claude models; Codex cloud runs only OpenAI models)", "Design implication: new UX for supervising asynchronous work: status, diffs, approvals, interrupting an agent"],
     images: ["/media/image50.webp"],
@@ -305,7 +305,7 @@ export const slides: Slide[] = [
   {
     id: 32,
     layout: "prose",
-    title: "JEV (9/2026): A “SYSTEM ONE” CLASSIFIER MODEL",
+    title: "Jev (9/2026): A “System One” Classifier Model",
     items: [],
     paragraphs: ["9/15/2026: TypeSafe AI releases Jev, a “System One” model", "Not a chatbot; does not write text", "Reads unstructured input (up to 64k tokens) plus a set of questions", "Returns typed decisions in a single pass: a choice from a list, a score, or null", "Discriminative model (classification/regression): same family as the decision trees and SVMs earlier in the deck, not a generative LLM", "Think of it as a fast, smart IF statement", "Reported speed and cost: TypeSafe claims up to ~200x faster and ~400x cheaper than comparable LLMs on these tasks", "LiteLLM benchmark (9/20/2026): routing 5.43x faster than Haiku at 96% lower cost", "Treat vendor claims as claims", "Uses so far: routing requests to the right model, query classification, reranking, citation checks, evals, safety gates for coding agents (auto-approving safe commands)", "Why it matters: Kahneman’s System 1 vs. System 2", "Reasoning models = slow, deliberate System 2; Jev = fast System 1", "Not every step needs a giant LLM", "Anyone can fine-tune a Jev-like classifier cheaply (Together AI tutorial, ~$17)"],
     images: ["/media/image75.webp", "/media/image46.webp"],
@@ -315,7 +315,7 @@ export const slides: Slide[] = [
   {
     id: 33,
     layout: "diagram",
-    title: "HARDWARE, HYPERSCALERS/NEOCLOUDS, EDGE, AND MORE",
+    title: "Hardware, Hyperscalers/Neoclouds, Edge, and More",
     items: [{"text": "Google’s Project Suncatcher moonshot", "level": 0}],
     images: ["/media/image41.webp", "/media/image51.webp", "/media/image43.webp", "/media/image56.webp"],
     notes: "Neoclouds focus on GPUaaS for AI/ML\nHyperscaler clouds – large tech companies with massive data centers (AWS, Azure, GCP, etc)\nGPU: parallel processing many tasks, graphics\nTPU: calculating tensors specifically",
@@ -333,7 +333,7 @@ export const slides: Slide[] = [
   {
     id: 35,
     layout: "image",
-    title: "VIBE CODING",
+    title: "Vibe Coding",
     items: [],
     images: ["/media/image47.webp"],
     notes: "",
@@ -342,7 +342,7 @@ export const slides: Slide[] = [
   {
     id: 36,
     layout: "checklist",
-    title: "WHEN TO USE VIBE CODING",
+    title: "When to Use Vibe Coding",
     items: [{"text": "Complex algorithms", "level": 0, "kind": "no"}, {"text": "Mission-critical systems", "level": 0, "kind": "no"}, {"text": "Security-sensitive components", "level": 0, "kind": "no"}, {"text": "Legacy system integration", "level": 0, "kind": "no"}, {"text": "Rapid prototyping MVPs", "level": 0, "kind": "yes"}, {"text": "Designing front-end interactions", "level": 0, "kind": "yes"}, {"text": "Speeding up standard features", "level": 0, "kind": "yes"}, {"text": "Solo projects", "level": 0, "kind": "yes"}, {"text": "You can’t code and this is your only option", "level": 0, "kind": "maybe"}],
     images: ["/media/image63.webp", "/media/image52.webp"],
     notes: "",
@@ -362,7 +362,7 @@ export const slides: Slide[] = [
   {
     id: 38,
     layout: "image",
-    title: "REMEMBER: GARBAGE IN, GARBAGE OUT",
+    title: "Remember: Garbage In, Garbage Out",
     items: [],
     images: ["/media/image66.webp"],
     notes: "",
@@ -380,7 +380,7 @@ export const slides: Slide[] = [
   {
     id: 40,
     layout: "diagram",
-    title: "THE ITERATION PROCESS",
+    title: "The Iteration Process",
     items: [{"text": "“Creative direct” and curate", "level": 0}, {"text": "(computationally expensive)", "level": 0}],
     images: ["/media/image97.webp"],
     notes: "Human = creative director\nAI = overeager intern",
@@ -389,7 +389,7 @@ export const slides: Slide[] = [
   {
     id: 41,
     layout: "diagram",
-    title: "THE ITERATION PROCESS",
+    title: "The Iteration Process",
     items: [{"text": "Probe and pivot", "level": 0}],
     images: ["/media/image78.webp", "/media/image57.webp"],
     notes: "Human = creative director\nAI = overeager intern",
@@ -398,7 +398,7 @@ export const slides: Slide[] = [
   {
     id: 42,
     layout: "diagram",
-    title: "THE ITERATION PROCESS",
+    title: "The Iteration Process",
     items: [{"text": "This is still true! Start with basic MVPs, then expand", "level": 0}],
     images: ["/media/image55.webp"],
     notes: "Like “sketching” an idea with text",
@@ -407,7 +407,7 @@ export const slides: Slide[] = [
   {
     id: 43,
     layout: "bullets",
-    title: "PRODUCT REQUIREMENTS DOC",
+    title: "Product Requirements Doc",
     items: [{"text": "Problem / goal", "level": 0}, {"text": "Tools / frameworks to use", "level": 0}, {"text": "Core features (primary JTBD/user flow)", "level": 0}, {"text": "Key features / components", "level": 0}, {"text": "Non-functional requirements", "level": 0}, {"text": "Design vibe/visual language", "level": 0}, {"text": "Edge cases", "level": 0}, {"text": "Success criteria / metrics", "level": 0}, {"text": "Constraints / assumptions", "level": 0}, {"text": "\"Help me make a PRD for an app I'm looking to vibe code.", "level": 0}, {"text": "I'm looking for a [APP DESCRIPTION] where users can do [ACTION]. Users should be able to [ACTION DETAILS].", "level": 0}, {"text": "Help me think through the rest of the app, for example: [FEATURE DETAILS].", "level": 0}, {"text": "We should think through [QUESTIONS].", "level": 0}, {"text": "I've attached an example PRD that is well fleshed out as guidance.\"", "level": 0}, {"text": "More ChatPRD templates", "level": 0}, {"text": "INPUTS > ENVIRONMENT > ITERATE > UNDERSTAND > DEBUG", "level": 0}],
     images: [],
     notes: "",
@@ -416,7 +416,7 @@ export const slides: Slide[] = [
   {
     id: 44,
     layout: "bullets",
-    title: "UPLOADING DESIGNS & MOCKS",
+    title: "Uploading Designs & Mocks",
     items: [{"text": "Figma’s MCP server helps AI agents better implement designs", "level": 0}, {"text": "You can still upload Figma designs for context", "level": 0}, {"text": "Pro tip: Use Figma MCP for highest fidelity translation", "level": 0}, {"text": "INPUTS > ENVIRONMENT > ITERATE > UNDERSTAND > DEBUG", "level": 0}],
     images: ["/media/image54.webp"],
     notes: "",
@@ -425,7 +425,7 @@ export const slides: Slide[] = [
   {
     id: 45,
     layout: "bullets",
-    title: "COLLECT REFERENCES",
+    title: "Collect References",
     items: [{"text": "21st.dev has lots of UI components for AI agents", "level": 0}, {"text": "Usability patterns", "level": 0}, {"text": "Visual design references", "level": 0}, {"text": "Competitive analysis", "level": 0}, {"text": "INPUTS > ENVIRONMENT > ITERATE > UNDERSTAND > DEBUG", "level": 0}],
     images: ["/media/image67.webp"],
     notes: "",
@@ -434,7 +434,7 @@ export const slides: Slide[] = [
   {
     id: 46,
     layout: "diagram",
-    title: "GENERATING DESIGNS",
+    title: "Generating Designs",
     items: [{"text": "Google’s Stitch", "level": 0}, {"text": "(Currently much more limited than code gen)", "level": 0}, {"text": "INPUTS > ENVIRONMENT > ITERATE > UNDERSTAND > DEBUG", "level": 0}],
     images: ["/media/image98.webp", "/media/image96.webp"],
     notes: "",
@@ -443,7 +443,7 @@ export const slides: Slide[] = [
   {
     id: 47,
     layout: "diagram",
-    title: "GENERATING DESIGNS",
+    title: "Generating Designs",
     items: [{"text": "Figma Design", "level": 0}, {"text": "Figma’s “Prompt to edit” alpha (different from Figma Make)", "level": 0}, {"text": "INPUTS > ENVIRONMENT > ITERATE > UNDERSTAND > DEBUG", "level": 0}],
     images: ["/media/image62.webp"],
     notes: "",
@@ -479,7 +479,7 @@ export const slides: Slide[] = [
   {
     id: 51,
     layout: "bullets",
-    title: "SECOND-ORDER EFFECTS",
+    title: "Second-Order Effects",
     items: [{"text": "Ethics of applications (predictive policing, autonomous weapons)", "level": 0}, {"text": "Computational power (training, data centers)", "level": 0}, {"text": "Social upheaval, job loss", "level": 0}],
     images: ["/media/image84.webp", "/media/image83.webp", "/media/image77.webp", "/media/image89.webp"],
     notes: "- Kurzweil believes singularity must come with UBI",
@@ -488,7 +488,7 @@ export const slides: Slide[] = [
   {
     id: 52,
     layout: "prose",
-    title: "JOB DISPLACEMENT: WHAT THE 2026 DATA SHOWS",
+    title: "Job Displacement: What the 2026 Data Shows",
     items: [],
     paragraphs: ["Announced U.S. job cuts attributed to AI: 116,175 from Jan to Aug 2026, out of ~530,000 total announced cuts (Challenger, Gray & Christmas)", "By May, AI-attributed cuts had already passed all of 2025", "Entry level is where it shows", "Stanford’s “Canaries in the Coal Mine” study: no economy-wide collapse, but weaker employment for workers aged 22-25 in AI-exposed jobs", "Harvard Gazette (9/2026): entry-level postings down as much as 73% in some fields over four years", "Forecasts diverge: Dario Amodei warned in 2025 that AI could eliminate half of entry-level white-collar jobs", "Goldman Sachs (10/2026): about 1 in 11 workers could be displaced", "McKinsey 2026 survey: 39% of respondents expect AI-related headcount cuts next year", "Still contested: companies may cite AI for cuts driven by other causes", "World Economic Forum calls AI’s role in entry-level hiring slowdowns “contested”", "For this class: what does a junior designer’s first job look like when agents handle production work?", "Judgment, taste, research, and orchestration become the entry ticket"],
     images: ["/media/image73.webp", "/media/image69.webp", "/media/image71.webp"],
@@ -516,7 +516,7 @@ export const slides: Slide[] = [
   {
     id: 55,
     layout: "image",
-    title: "WE LIVE IN THE SLOP NOW",
+    title: "We Live in the Slop Now",
     items: [],
     images: ["/media/image94.webp", "/media/image93.webp"],
     notes: "",
@@ -534,7 +534,7 @@ export const slides: Slide[] = [
   {
     id: 57,
     layout: "image",
-    title: "SO IS THIS A BUBBLE?",
+    title: "So Is This a Bubble?",
     items: [],
     images: ["/media/image90.webp", "/media/image95.webp"],
     notes: "https://www.businessinsider.com/big-tech-moonshots-over-amazon-facebook-google-microsoft-2022-9",
@@ -543,7 +543,7 @@ export const slides: Slide[] = [
   {
     id: 58,
     layout: "diagram",
-    title: "SO IS THIS A BUBBLE?",
+    title: "So Is This a Bubble?",
     items: [{"text": "Marc Andreessen, 8/20/2011", "level": 0}, {"text": "Fortune, 10/7/2025", "level": 0}],
     images: ["/media/image88.webp", "/media/image86.webp"],
     notes: "",
@@ -552,7 +552,7 @@ export const slides: Slide[] = [
   {
     id: 59,
     layout: "timeline",
-    title: "SO IS THIS A BUBBLE?",
+    title: "So Is This a Bubble?",
     items: [{"text": "11/12: Jensen resigned ($166)", "level": 0}, {"text": "10/29: Alice Huang/Megaspeed scandal ($213)", "level": 0}, {"text": "11/17: Quarterly earnings ($156)", "level": 0}, {"text": "11/17: Quarterly earnings ($156)", "level": 0}, {"text": "11/20: Fear and panic ($125)", "level": 0}, {"text": "11/23: Jensen reinstated ($165)", "level": 0}, {"text": "12/2 (Today): Testifying in Congress", "level": 0}, {"text": "11/11: Affair 2 with subordinate ($173)", "level": 0}],
     images: ["/media/image80.webp"],
     notes: "",

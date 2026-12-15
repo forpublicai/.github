@@ -410,6 +410,7 @@ export default function App() {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      const metaOrCtrl = e.metaKey || e.ctrlKey;
       if (e.key === "ArrowRight" || e.key === " " || e.key === "PageDown") {
         e.preventDefault();
         setReverse(false);
@@ -422,9 +423,14 @@ export default function App() {
         go(0);
       } else if (e.key === "End") {
         go(TOTAL_SLIDES - 1);
-      } else if ((e.key === "n" || e.key === "N") && hasNotes) {
+      } else if ((e.key === "r" || e.key === "R") && !metaOrCtrl && !e.altKey) {
+        e.preventDefault();
+        setReverse(true);
+        go(0);
+      } else if ((e.key === "n" || e.key === "N") && hasNotes && !metaOrCtrl) {
         setNotesOpen((v) => !v);
-      } else if (e.key === "o" || e.key === "O") {
+      } else if (metaOrCtrl && e.key === ".") {
+        e.preventDefault();
         setOverview((v) => !v);
       } else if (e.key === "Escape" && overview) {
         setOverview(false);
@@ -463,30 +469,30 @@ export default function App() {
   }, [go, index]);
 
   return (
-    <div className={`deck ${overview ? "with-overview" : ""}`}>
-      {overview && (
-        <aside className="overview-drawer" aria-label="Slide outline">
-          <h2>Outline</h2>
-          <div className="overview-list">
-            {slides.map((s, i) => (
-              <button
-                type="button"
-                key={s.id}
-                className={`overview-item ${i === index ? "current" : ""}`}
-                onClick={() => {
-                  setReverse(i < index);
-                  go(i);
-                }}
-              >
-                <span className="num">{String(s.id).padStart(2, "0")}</span>
-                <span className="ttl">{s.title || `Slide ${s.id}`}</span>
-              </button>
-            ))}
-          </div>
-        </aside>
-      )}
-
+    <div className="deck">
       <div className={`deck-main ${isCover ? "is-cover" : "is-inner"}`}>
+        {overview && (
+          <aside className="overview-panel" aria-label="Slide outline">
+            <h2>Outline</h2>
+            <div className="overview-list">
+              {slides.map((s, i) => (
+                <button
+                  type="button"
+                  key={s.id}
+                  className={`overview-item ${i === index ? "current" : ""}`}
+                  onClick={() => {
+                    setOverview(false);
+                    setReverse(i < index);
+                    go(i);
+                  }}
+                >
+                  <span className="num">{String(s.id).padStart(2, "0")}</span>
+                  <span className="ttl">{s.title || `Slide ${s.id}`}</span>
+                </button>
+              ))}
+            </div>
+          </aside>
+        )}
         {isCover && (
           <header className="topbar">
             <div className="brand">
