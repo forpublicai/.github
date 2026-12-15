@@ -1,11 +1,14 @@
 :root {
   --bg: #ffffff;
   --ink: #111111;
-  --muted: #6b6b6b;
+  --muted: #5c5c5c;
   --line: #e6e6e6;
   --soft: #f5f5f5;
   --font: "Outfit", sans-serif;
   --slide-pad: clamp(1.25rem, 4vw, 3rem);
+  --text: clamp(1.125rem, 1.6vw, 1.25rem);
+  --text-lh: 1.6;
+  --meta: clamp(0.9375rem, 1.2vw, 1.05rem);
   color-scheme: light;
 }
 
@@ -69,8 +72,8 @@ a {
 .overview-drawer h2 {
   margin: 0 0 0.75rem;
   padding: 0 0.5rem;
-  font-size: 0.75rem;
-  font-weight: 600;
+  font-size: var(--meta);
+  font-weight: 500;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);
@@ -84,15 +87,15 @@ a {
 
 .overview-item {
   display: grid;
-  grid-template-columns: 2.25rem 1fr;
-  gap: 0.5rem;
+  grid-template-columns: 2.5rem 1fr;
+  gap: 0.55rem;
   align-items: baseline;
   width: 100%;
   text-align: left;
-  padding: 0.55rem 0.5rem;
+  padding: 0.6rem 0.5rem;
   border-radius: 4px;
   color: var(--ink);
-  line-height: 1.3;
+  line-height: 1.4;
 }
 
 .overview-item:hover {
@@ -101,17 +104,17 @@ a {
 
 .overview-item.current {
   background: var(--soft);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .overview-item .num {
   font-variant-numeric: tabular-nums;
-  font-size: 0.8rem;
+  font-size: var(--meta);
   color: var(--muted);
 }
 
 .overview-item .ttl {
-  font-size: 0.9rem;
+  font-size: 1.05rem;
 }
 
 .deck-main {
@@ -144,13 +147,13 @@ a {
 }
 
 .brand-mark {
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-size: 1.05rem;
+  font-weight: 500;
   letter-spacing: -0.02em;
 }
 
 .brand-sub {
-  font-size: 0.7rem;
+  font-size: 0.875rem;
   color: var(--muted);
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -167,7 +170,7 @@ a {
 }
 
 .chrome-actions button {
-  font-size: 0.8rem;
+  font-size: var(--meta);
   font-weight: 500;
   color: var(--muted);
   padding: 0.25rem 0;
@@ -182,7 +185,7 @@ a {
 
 .counter {
   font-variant-numeric: tabular-nums;
-  font-size: 0.8rem;
+  font-size: var(--meta);
   color: var(--muted);
 }
 
@@ -221,9 +224,9 @@ a {
 
 .kicker {
   margin: 0;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-size: var(--meta);
+  font-weight: 500;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -231,7 +234,7 @@ a {
 h1,
 .h1 {
   margin: 0;
-  font-weight: 700;
+  font-weight: 500;
   font-size: clamp(2rem, 5vw, 3.75rem);
   line-height: 1.05;
   letter-spacing: -0.03em;
@@ -241,7 +244,7 @@ h1,
 
 .h2 {
   margin: 0;
-  font-weight: 700;
+  font-weight: 500;
   font-size: clamp(1.45rem, 3.2vw, 2.35rem);
   line-height: 1.12;
   letter-spacing: -0.025em;
@@ -252,9 +255,9 @@ h1,
 .lede {
   margin: 0;
   color: var(--muted);
-  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  font-size: clamp(1.15rem, 2vw, 1.35rem);
   max-width: 42ch;
-  line-height: 1.4;
+  line-height: 1.55;
 }
 
 .item-list {
@@ -262,37 +265,38 @@ h1,
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 0.45rem;
+  gap: 0.55rem;
   max-width: 58ch;
 }
 
 .item-list li {
   padding-left: 0;
   color: var(--ink);
-  font-size: clamp(0.95rem, 1.4vw, 1.1rem);
-  line-height: 1.45;
+  font-size: var(--text);
+  line-height: var(--text-lh);
 }
 
 .item-list li.lvl-1 {
   padding-left: 1rem;
   color: var(--muted);
-  font-size: 0.95em;
+  font-size: 1em;
 }
 
 .prose {
   display: grid;
-  gap: 0.65rem;
-  max-width: 68ch;
-  max-height: min(58vh, 520px);
+  gap: 0.85rem;
+  max-width: 62ch;
+  max-height: min(58vh, 560px);
   overflow: auto;
   padding-right: 0.25rem;
 }
 
 .prose p {
   margin: 0;
-  color: var(--ink);
-  font-size: clamp(0.9rem, 1.3vw, 1.02rem);
-  line-height: 1.5;
+  color: var(--muted);
+  font-size: var(--text);
+  line-height: var(--text-lh);
+  font-weight: 400;
 }
 
 .media-row {
@@ -331,7 +335,7 @@ h1,
 .layout-title .brand-hero {
   margin: 0;
   font-size: clamp(2.75rem, 8vw, 5.5rem);
-  font-weight: 700;
+  font-weight: 500;
   line-height: 0.98;
   letter-spacing: -0.04em;
   max-width: 10ch;
@@ -379,7 +383,7 @@ h1,
 
 .compare-pane strong {
   font-size: clamp(1.05rem, 2vw, 1.35rem);
-  font-weight: 600;
+  font-weight: 500;
   letter-spacing: -0.02em;
   line-height: 1.25;
 }
@@ -387,21 +391,21 @@ h1,
 .compare-pane p {
   margin: 0;
   color: var(--muted);
-  line-height: 1.45;
-  font-size: 0.95rem;
+  line-height: var(--text-lh);
+  font-size: var(--text);
 }
 
 .cloud {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem 1rem;
+  gap: 0.45rem 1.15rem;
   max-width: 900px;
 }
 
 .cloud span {
-  font-size: clamp(0.9rem, 1.3vw, 1.05rem);
+  font-size: var(--text);
   color: var(--ink);
-  line-height: 1.5;
+  line-height: var(--text-lh);
 }
 
 .quiz {
@@ -413,8 +417,9 @@ h1,
 .quiz button {
   text-align: left;
   border-bottom: 1px solid var(--line);
-  padding: 0.75rem 0;
-  font-size: 1.05rem;
+  padding: 0.85rem 0;
+  font-size: var(--text);
+  line-height: var(--text-lh);
 }
 
 .quiz button:hover {
@@ -436,27 +441,27 @@ h1,
 
 .checklist-col h3 {
   margin: 0 0 0.25rem;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-size: var(--meta);
+  font-weight: 500;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);
 }
 
 .check {
   display: grid;
-  grid-template-columns: 3.5rem 1fr;
-  gap: 0.65rem;
+  grid-template-columns: 4rem 1fr;
+  gap: 0.75rem;
   align-items: baseline;
-  padding: 0.45rem 0;
+  padding: 0.55rem 0;
   border-top: 1px solid var(--line);
-  font-size: 0.95rem;
-  line-height: 1.4;
+  font-size: var(--text);
+  line-height: var(--text-lh);
 }
 
 .check .mark {
-  font-size: 0.75rem;
-  font-weight: 600;
+  font-size: var(--meta);
+  font-weight: 500;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--muted);
@@ -470,16 +475,18 @@ h1,
 
 .phase {
   display: grid;
-  grid-template-columns: 2rem 1fr;
-  gap: 0.75rem;
-  padding: 0.55rem 0;
+  grid-template-columns: 2.25rem 1fr;
+  gap: 0.85rem;
+  padding: 0.65rem 0;
   border-bottom: 1px solid var(--line);
+  font-size: var(--text);
+  line-height: var(--text-lh);
 }
 
 .phase-num {
   font-variant-numeric: tabular-nums;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--meta);
   font-weight: 500;
 }
 
@@ -498,9 +505,9 @@ h1,
 
 .notes-panel h3 {
   margin: 0 0 0.4rem;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-size: var(--meta);
+  font-weight: 500;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -508,9 +515,9 @@ h1,
 .notes-panel p {
   margin: 0;
   white-space: pre-wrap;
-  color: var(--ink);
-  font-size: 0.85rem;
-  line-height: 1.45;
+  color: var(--muted);
+  font-size: var(--text);
+  line-height: var(--text-lh);
 }
 
 .footer-nav {
@@ -549,7 +556,7 @@ h1,
 }
 
 .links a {
-  font-size: 0.85rem;
+  font-size: var(--text);
   word-break: break-all;
 }
 
@@ -587,8 +594,8 @@ h1,
   color: var(--muted);
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  font-size: 0.75rem;
-  font-weight: 600;
+  font-size: var(--meta);
+  font-weight: 500;
 }
 
 @media (max-width: 860px) {
