@@ -386,6 +386,7 @@ export default function App() {
   const [reverse, setReverse] = useState(false);
   const slide = slides[index];
   const hasNotes = Boolean(slide.notes?.trim());
+  const isCover = index === 0;
 
   useEffect(() => {
     if (!hasNotes) setNotesOpen(false);
@@ -469,34 +470,27 @@ export default function App() {
         </aside>
       )}
 
-      <div className="deck-main">
-        <header className="topbar">
-          <div className="brand">
-            <div className="brand-mark">{DECK_TITLE}</div>
-            <div className="brand-sub">{DECK_SUBTITLE}</div>
-          </div>
-          <div className="chrome-actions">
-            {hasNotes && (
+      <div className={`deck-main ${isCover ? "is-cover" : "is-inner"}`}>
+        {isCover && (
+          <header className="topbar">
+            <div className="brand">
+              <div className="brand-mark">{DECK_TITLE}</div>
+              <div className="brand-sub">{DECK_SUBTITLE}</div>
+            </div>
+            <div className="chrome-actions">
               <button
                 type="button"
-                className={notesOpen ? "active" : undefined}
-                onClick={() => setNotesOpen((v) => !v)}
+                className={overview ? "active" : undefined}
+                onClick={() => setOverview((v) => !v)}
               >
-                Notes
+                Outline
               </button>
-            )}
-            <button
-              type="button"
-              className={overview ? "active" : undefined}
-              onClick={() => setOverview((v) => !v)}
-            >
-              Outline
-            </button>
-            <div className="counter">
-              {index + 1}/{TOTAL_SLIDES}
+              <div className="counter">
+                {index + 1}/{TOTAL_SLIDES}
+              </div>
             </div>
-          </div>
-        </header>
+          </header>
+        )}
 
         <main className="stage">
           <SlideView slide={slide} reverse={reverse} />
@@ -510,6 +504,17 @@ export default function App() {
         )}
 
         <footer className="footer-nav">
+          <div className="footer-side footer-side-left">
+            {!isCover && (
+              <button
+                type="button"
+                className={`chrome-min ${overview ? "active" : ""}`}
+                onClick={() => setOverview((v) => !v)}
+              >
+                Outline
+              </button>
+            )}
+          </div>
           <div className="nav-btns">
             <button
               type="button"
@@ -531,6 +536,17 @@ export default function App() {
             >
               →
             </button>
+          </div>
+          <div className="footer-side footer-side-right">
+            {hasNotes && (
+              <button
+                type="button"
+                className={`chrome-min ${notesOpen ? "active" : ""}`}
+                onClick={() => setNotesOpen((v) => !v)}
+              >
+                Notes
+              </button>
+            )}
           </div>
         </footer>
       </div>
