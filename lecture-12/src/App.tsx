@@ -90,21 +90,24 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
 
   if (slide.layout === "quote" || slide.layout === "quote-card") {
     return (
-      <SlideShell reverse={reverse} title={slide.title} titleClass="h2">
-        <div className="quote-block">
-          <h1 className="h1">
+      <article className={`slide layout-quote ${reverse ? "reverse" : ""}`}>
+        <blockquote className="quote-fill">
+          <p className="quote-text">
             {slide.items[0]?.text ??
               "“The best way to predict your future is to create it.”"}
-          </h1>
-        </div>
+          </p>
+          {slide.title ? (
+            <footer className="quote-attrib">{slide.title}</footer>
+          ) : null}
+        </blockquote>
         {hasImages && (
-          <div className="media-row single">
+          <div className="media-row single quote-media">
             {slide.images.slice(0, 1).map((src) => (
               <img key={src} src={src} alt="" />
             ))}
           </div>
         )}
-      </SlideShell>
+      </article>
     );
   }
 
