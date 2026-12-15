@@ -308,6 +308,17 @@ h1,
   font-size: 1em;
 }
 
+.item-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+.item-link:hover {
+  color: var(--muted);
+}
+
 .prose {
   display: grid;
   gap: 0.85rem;

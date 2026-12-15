@@ -320,11 +320,27 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
           key={`${it.text}-${i}`}
           className={it.level ? `lvl-${it.level}` : undefined}
         >
-          {it.text}
+          {it.href ? (
+            <a
+              className="item-link"
+              href={it.href}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {it.text}
+            </a>
+          ) : (
+            it.text
+          )}
         </li>
       ))}
     </ul>
   );
+
+  const itemHrefs = new Set(
+    slide.items.map((it) => it.href).filter(Boolean) as string[],
+  );
+  const extraLinks = slide.links.filter((href) => !itemHrefs.has(href));
 
   if (showSplit) {
     return (
@@ -332,9 +348,9 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
         <div className="split-media">
           <div className="copy">
             {list}
-            {slide.links.length > 0 && (
+            {extraLinks.length > 0 && (
               <div className="links">
-                {slide.links.map((href) => (
+                {extraLinks.map((href) => (
                   <a key={href} href={href} target="_blank" rel="noreferrer">
                     Source
                   </a>

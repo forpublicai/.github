@@ -1,4 +1,4 @@
-export type SlideItem = { text: string; level?: number; kind?: 'yes' | 'no' | 'maybe' };
+export type SlideItem = { text: string; level?: number; kind?: 'yes' | 'no' | 'maybe'; href?: string };
 export type Slide = {
   id: number;
   layout: string;
@@ -221,10 +221,10 @@ export const slides: Slide[] = [
     id: 23,
     layout: "media",
     title: "Aza Raskin and the Earth Species Project (3:40 – 10:40)",
-    items: [{"text": "LLMs are a different beast 🦁", "level": 0}],
+    items: [{"text": "LLMs are a different beast 🦁", "level": 0, "href": "https://youtu.be/rjvsl0mhqTk?t=220"}],
     images: ["/media/image34.webp"],
     notes: "",
-    links: [],
+    links: ["https://youtu.be/rjvsl0mhqTk?t=220"],
   },
   {
     id: 24,
