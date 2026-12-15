@@ -204,13 +204,33 @@ a {
   height: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: clamp(0.75rem, 1.8vh, 1.35rem);
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: clamp(1rem, 2.2vh, 1.6rem);
   animation: fade 280ms ease;
 }
 
 .slide.reverse {
   animation-name: fade;
+}
+
+.slide-head {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+  max-width: 100%;
+}
+
+.slide-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.85rem, 1.8vh, 1.35rem);
+  align-items: stretch;
+  justify-content: flex-start;
 }
 
 @keyframes fade {
@@ -220,15 +240,6 @@ a {
   to {
     opacity: 1;
   }
-}
-
-.kicker {
-  margin: 0;
-  font-size: var(--meta);
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--muted);
 }
 
 h1,
@@ -327,12 +338,7 @@ h1,
   border-radius: 0;
 }
 
-.layout-title {
-  justify-content: flex-end;
-  padding-bottom: 6vh;
-}
-
-.layout-title .brand-hero {
+.brand-hero {
   margin: 0;
   font-size: clamp(2.75rem, 8vw, 5.5rem);
   font-weight: 500;
@@ -340,10 +346,6 @@ h1,
   letter-spacing: -0.04em;
   max-width: 10ch;
   color: var(--ink);
-}
-
-.layout-section {
-  justify-content: center;
 }
 
 .compare {

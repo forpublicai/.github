@@ -25,17 +25,9 @@ export const slides: Slide[] = [
     notes: "",
     links: [],
   },
+
   {
     id: 2,
-    layout: "callout",
-    title: "Course feedback",
-    items: [{"text": "Please complete the course feedback survey", "level": 0}],
-    images: ["/media/image1.webp"],
-    notes: "",
-    links: ["https://go.blueja.io/9six9Rlse0OhedwPYLoAvg"],
-  },
-  {
-    id: 3,
     layout: "compare",
     title: "WHERE YA AT?",
     items: [],
@@ -46,7 +38,7 @@ export const slides: Slide[] = [
     right: {"label": "“The singularity is near”", "detail": "Ray Kurzweil — human–AI cyborgs merging into a super species by 2045", "image": "/media/image25.webp"},
   },
   {
-    id: 4,
+    id: 3,
     layout: "cloud",
     title: "YOU MAY HAVE HEARD OF THESE...",
     items: [{"text": "Artificial intelligence (AI)", "level": 0}, {"text": "Artificial general intelligence (AGI)", "level": 0}, {"text": "GenAI (generative AI)", "level": 0}, {"text": "Perceptrons, artificial neural networks (ANNs)", "level": 0}, {"text": "Machine learning (ML)", "level": 0}, {"text": "Deep learning", "level": 0}, {"text": "Reinforcement learning (RL)", "level": 0}, {"text": "Diffusion models", "level": 0}, {"text": "Generative adversarial networks (GANs)", "level": 0}, {"text": "Tensors", "level": 0}, {"text": "Transformer models, generative pre-trained transformer (GPT)", "level": 0}, {"text": "Context windows, tokens", "level": 0}, {"text": "Large language models (LLMs)", "level": 0}, {"text": "Agents, agentic AI", "level": 0}, {"text": "Vibe coding", "level": 0}, {"text": "Retrieval augmented generation (RAG)", "level": 0}, {"text": "Model context protocol (MCP)", "level": 0}, {"text": "Tools, tool calls", "level": 0}],
@@ -55,7 +47,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 5,
+    id: 4,
     layout: "quiz",
     title: "WHAT WAS INVENTED FIRST?",
     items: [{"text": "Mobile phones", "level": 0}, {"text": "The internet", "level": 0}, {"text": "Artificial intelligence", "level": 0}],
@@ -64,7 +56,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 6,
+    id: 5,
     layout: "timeline",
     title: "WHAT WAS INVENTED FIRST?",
     items: [{"text": "1973 Motorola makes first phone call", "level": 0}, {"text": "1969 ARPANET connects first 4 computers", "level": 0}, {"text": "1983 ARPANET changes to TCP/IP standard", "level": 0}, {"text": "1956 Dartmouth Conference (brainstorming on AI)", "level": 0}],
@@ -73,7 +65,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 7,
+    id: 6,
     layout: "image",
     title: "Tech innovation’s hype cycle",
     items: [],
@@ -82,7 +74,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 8,
+    id: 7,
     layout: "image",
     title: "Gartner",
     items: [],
@@ -91,7 +83,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 9,
+    id: 8,
     layout: "image",
     title: "AI on the hype cycle",
     items: [],
@@ -100,7 +92,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 10,
+    id: 9,
     layout: "image",
     title: "MANY HYPE CYCLES OF AI",
     items: [],
@@ -109,7 +101,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 11,
+    id: 10,
     layout: "phases",
     title: "PHASES OF AI",
     items: [{"text": "1. Symbolic AI (1956-1969): logic programming, cybernetics, connectionism, perceptrons", "level": 0}, {"text": "2. Expert systems (1980-1987): rules-based, focused on structured knowledge bases, deterministic, explainable", "level": 0}, {"text": "3a. Machine learning (1993-2005): statistical models/algorithms, IBM Deep Blue + AlphaGo", "level": 0}, {"text": "3b. Deep learning (2012-present): ImageNet, CNNs, LLMs, generative AI, NLP", "level": 0}, {"text": "1969 Perceptrons had limits -> AI winter #1 (investors pull out)", "level": 0}, {"text": "1987 Expert systems had limits -> AI winter #2 (investors pull out)", "level": 0}, {"text": "2005 Not enough data for ML -> mini-winter, Web 2.0 rises", "level": 0}],
@@ -118,7 +110,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 12,
+    id: 11,
     layout: "image",
     title: "Source: Jeff Winter",
     items: [],
@@ -127,7 +119,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 13,
+    id: 12,
     layout: "diagram",
     title: "PERCEPTRONS",
     items: [{"text": "Perceptron, 1st unit in an artificial neural network", "level": 0}, {"text": "Inspired by biology, modeled by math", "level": 0}, {"text": "Frank Rosenblatt, 1958", "level": 0}],
@@ -136,7 +128,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 14,
+    id: 13,
     layout: "bullets",
     title: "RULE-BASED SYSTEMS",
     items: [{"text": "Pre-defined rules (IF/THEN logic)", "level": 0}, {"text": "References expert knowledge database", "level": 0}, {"text": "Inference engine applies the rule", "level": 0}, {"text": "Pros: Easily interpretable, transparent", "level": 0}, {"text": "Cons: Inflexible, not enough data, required a ton of manual rule encoding", "level": 0}, {"text": "Note: “If/Then” is interesting book on 1960s early tech company using rule-based algos to simulate a “People Machine” model –– a vintage Cambridge Analytica", "level": 0}],
@@ -145,7 +137,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 15,
+    id: 14,
     layout: "diagram",
     title: "MACHINE LEARNING",
     items: [],
@@ -154,7 +146,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 16,
+    id: 15,
     layout: "steps",
     title: "MACHINE LEARNING",
     items: [{"text": "All machine-learning algorithms, no matter how different, follow the same basic pattern:", "level": 0}, {"text": "Turn the real world into numbers (feature encoding).", "level": 0}, {"text": "Learn from examples using some internal rule (optimization / pattern-finding).", "level": 0}, {"text": "Store what was learned as parameters or structure (weights, tree splits, cluster centers).", "level": 0}, {"text": "Check if it works on new data (validation/testing).", "level": 0}, {"text": "Some models learn gradually in multiple passes (neural nets); others solve the problem in one go", "level": 0}],
@@ -163,7 +155,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 17,
+    id: 16,
     layout: "image",
     title: "MACHINE LEARNING",
     items: [{"text": "Github/ml_animated (binary classification model)", "level": 0}],
@@ -172,7 +164,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 18,
+    id: 17,
     layout: "diagram",
     title: "OTHER MACHINE LEARNING ALGORITHMS",
     items: [{"text": "Support vector machines are vectors (in N-dimensions) to differentiate points", "level": 0}, {"text": "KNN classifies new points based on proximity to existing classes (still used in maps)", "level": 0}, {"text": "Decision tree algorithms move through a tree to assign the value of the final leaf node", "level": 0}, {"text": "Popular Machine Learning Algorithms", "level": 0}],
@@ -181,7 +173,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 19,
+    id: 18,
     layout: "bullets",
     title: "Artificial neural network (ANN)",
     items: [{"text": "Deep learning extended the single perceptron into multi-layer neural networks to learn complex patterns (artificial neural networks aka ANNs)/", "level": 0}, {"text": "Hidden layers = non-linear decision boundaries", "level": 0}, {"text": "Added techniques like backpropagation, GPUs, large datasets", "level": 0}, {"text": "Convolutional neural networks (CNNs) = used for grid-like data like images and videos (ImageNet revolution)", "level": 0}, {"text": "DEEP LEARNING", "level": 0}],
@@ -190,7 +182,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 20,
+    id: 19,
     layout: "diagram",
     title: "BIG DATA CHANGES THE GAME (MID-2010s)",
     items: [{"text": "VentureBeat, 2/9/2014 (archived)", "level": 0}, {"text": "Pokemon or Big Data quiz, April 2014", "level": 0}],
@@ -199,7 +191,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 21,
+    id: 20,
     layout: "diagram",
     title: "Westworld, 2016",
     items: [{"text": "GPT-1 released 2018", "level": 0}, {"text": "PREDICTING GPT", "level": 0}],
@@ -208,7 +200,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 22,
+    id: 21,
     layout: "diagram",
     title: "EMBEDDINGS",
     items: [{"text": "Embeddings extract data features and turn into a vector space for use in ML models", "level": 0}],
@@ -217,7 +209,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 23,
+    id: 22,
     layout: "bullets",
     title: "TENSORS & LARGE LANGUAGE MODELS (LLMs)",
     items: [{"text": "Embeddings…", "level": 0}, {"text": "Store tokens (words, subwords, characters) as vectors, capturing semantic/contextual meaning", "level": 0}, {"text": "Data structure is called “tensor” (multi-dimensional arrays of matrices)", "level": 0}, {"text": "Forming a large-language model (LLMs) with these tensors of many tokens", "level": 0}, {"text": "Context windows are the max # of tokens that can be seen at once (use tools like RAG, retrieval-augmented generation, to handle long convos)", "level": 0}],
@@ -226,7 +218,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 24,
+    id: 23,
     layout: "media",
     title: "Aza Raskin and the Earth Species Project (3:40 – 10:40)",
     items: [{"text": "LLMs are a different beast 🦁", "level": 0}],
@@ -235,7 +227,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 25,
+    id: 24,
     layout: "diagram",
     title: "GENERATING IMAGES",
     items: [{"text": "Generative models: learn the distribution of the training set, can vary by text prompt", "level": 0}, {"text": "Diffusion models: create new data by starting with random noise, adding patterns over time", "level": 0}, {"text": "Noising process", "level": 0}, {"text": "Gaussian blur process (compute running across every pixel 🡪 need for GPUs)", "level": 0}],
@@ -244,7 +236,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 26,
+    id: 25,
     layout: "bullets",
     title: "SCALING LAWS (2020-2022)",
     items: [{"text": "A model gets better in a predictable way as you increase:", "level": 0}, {"text": "Parameters (model size)", "level": 0}, {"text": "Training data", "level": 0}, {"text": "Compute (processing power used to train it)", "level": 0}, {"text": "Result: data center build outs!!", "level": 0}],
@@ -253,7 +245,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 27,
+    id: 26,
     layout: "prose",
     title: "TRAINING VS. INFERENCE",
     items: [],
@@ -263,7 +255,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 28,
+    id: 27,
     layout: "prose",
     title: "REASONING MODELS & CHAIN OF THOUGHT",
     items: [],
@@ -273,7 +265,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 29,
+    id: 28,
     layout: "prose",
     title: "MULTIMODAL & WORLD MODELS",
     items: [],
@@ -283,7 +275,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 30,
+    id: 29,
     layout: "diagram",
     title: "CONTINUING THE AUGMENTATION VS. AUTOMATION DEBATE",
     items: [{"text": "Intelligence augmentation (IA) vs. artificial intelligence (AI)", "level": 0}, {"text": "Engelbart’s goal: augment human intelligence with tools like mouse, hypertext, networked collaboration", "level": 0}],
@@ -292,7 +284,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 31,
+    id: 30,
     layout: "bullets",
     title: "AGENTIC AI, MCP, & TOOL CALLS",
     items: [{"text": "AI agents build on an LLM to incorporate multi-step planning, goal-oriented behavior, memory, and reasoning to execute tasks 🡪 autonomous, adaptive system", "level": 0}, {"text": "Tools and tool calls are specialized functions/API endpoints that an agent can reference to accomplish something (e.g. getting the weather, booking meetings, etc)", "level": 0}, {"text": "MCP (model context protocol) acts like an API layer for agents to interact with available software endpoints (e.g. Cursor agent using Figma MCP can see our design layers)", "level": 0}, {"text": "1 AI interaction could have many tool calls.", "level": 0}, {"text": "MCP servers are easy to set up in Cursor, Figma, Chrome, Notion, etc", "level": 0}],
@@ -301,7 +293,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 32,
+    id: 31,
     layout: "prose",
     title: "CLOUD AGENTS: WORK THAT RUNS WITHOUT YOU (2025-2026)",
     items: [],
@@ -311,7 +303,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 33,
+    id: 32,
     layout: "prose",
     title: "JEV (9/2026): A “SYSTEM ONE” CLASSIFIER MODEL",
     items: [],
@@ -321,7 +313,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 34,
+    id: 33,
     layout: "diagram",
     title: "HARDWARE, HYPERSCALERS/NEOCLOUDS, EDGE, AND MORE",
     items: [{"text": "Google’s Project Suncatcher moonshot", "level": 0}],
@@ -330,7 +322,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 35,
+    id: 34,
     layout: "section",
     title: "Vibe coding",
     items: [],
@@ -339,7 +331,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 36,
+    id: 35,
     layout: "image",
     title: "VIBE CODING",
     items: [],
@@ -348,7 +340,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 37,
+    id: 36,
     layout: "checklist",
     title: "WHEN TO USE VIBE CODING",
     items: [{"text": "Complex algorithms", "level": 0, "kind": "no"}, {"text": "Mission-critical systems", "level": 0, "kind": "no"}, {"text": "Security-sensitive components", "level": 0, "kind": "no"}, {"text": "Legacy system integration", "level": 0, "kind": "no"}, {"text": "Rapid prototyping MVPs", "level": 0, "kind": "yes"}, {"text": "Designing front-end interactions", "level": 0, "kind": "yes"}, {"text": "Speeding up standard features", "level": 0, "kind": "yes"}, {"text": "Solo projects", "level": 0, "kind": "yes"}, {"text": "You can’t code and this is your only option", "level": 0, "kind": "maybe"}],
@@ -357,7 +349,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 38,
+    id: 37,
     layout: "compare",
     title: "Prompting with vague, 1-shot ideas",
     items: [],
@@ -368,7 +360,7 @@ export const slides: Slide[] = [
     right: {"label": "Prepared vibes", "detail": "Thorough PRD + mocks · research references · Figma MCP · GitHub checkpoints", "image": null},
   },
   {
-    id: 39,
+    id: 38,
     layout: "image",
     title: "REMEMBER: GARBAGE IN, GARBAGE OUT",
     items: [],
@@ -377,7 +369,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 40,
+    id: 39,
     layout: "image",
     title: "https://ssojet.com/news/mastering-vibe-coding-essential-skills-for-the-future-of-tech#the-mechanics-of-vibe-coding",
     items: [],
@@ -386,7 +378,7 @@ export const slides: Slide[] = [
     links: ["https://ssojet.com/news/mastering-vibe-coding-essential-skills-for-the-future-of-tech#the-mechanics-of-vibe-coding"],
   },
   {
-    id: 41,
+    id: 40,
     layout: "diagram",
     title: "THE ITERATION PROCESS",
     items: [{"text": "“Creative direct” and curate", "level": 0}, {"text": "(computationally expensive)", "level": 0}],
@@ -395,7 +387,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 42,
+    id: 41,
     layout: "diagram",
     title: "THE ITERATION PROCESS",
     items: [{"text": "Probe and pivot", "level": 0}],
@@ -404,7 +396,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 43,
+    id: 42,
     layout: "diagram",
     title: "THE ITERATION PROCESS",
     items: [{"text": "This is still true! Start with basic MVPs, then expand", "level": 0}],
@@ -413,7 +405,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 44,
+    id: 43,
     layout: "bullets",
     title: "PRODUCT REQUIREMENTS DOC",
     items: [{"text": "Problem / goal", "level": 0}, {"text": "Tools / frameworks to use", "level": 0}, {"text": "Core features (primary JTBD/user flow)", "level": 0}, {"text": "Key features / components", "level": 0}, {"text": "Non-functional requirements", "level": 0}, {"text": "Design vibe/visual language", "level": 0}, {"text": "Edge cases", "level": 0}, {"text": "Success criteria / metrics", "level": 0}, {"text": "Constraints / assumptions", "level": 0}, {"text": "\"Help me make a PRD for an app I'm looking to vibe code.", "level": 0}, {"text": "I'm looking for a [APP DESCRIPTION] where users can do [ACTION]. Users should be able to [ACTION DETAILS].", "level": 0}, {"text": "Help me think through the rest of the app, for example: [FEATURE DETAILS].", "level": 0}, {"text": "We should think through [QUESTIONS].", "level": 0}, {"text": "I've attached an example PRD that is well fleshed out as guidance.\"", "level": 0}, {"text": "More ChatPRD templates", "level": 0}, {"text": "INPUTS > ENVIRONMENT > ITERATE > UNDERSTAND > DEBUG", "level": 0}],
@@ -422,7 +414,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 45,
+    id: 44,
     layout: "bullets",
     title: "UPLOADING DESIGNS & MOCKS",
     items: [{"text": "Figma’s MCP server helps AI agents better implement designs", "level": 0}, {"text": "You can still upload Figma designs for context", "level": 0}, {"text": "Pro tip: Use Figma MCP for highest fidelity translation", "level": 0}, {"text": "INPUTS > ENVIRONMENT > ITERATE > UNDERSTAND > DEBUG", "level": 0}],
@@ -431,7 +423,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 46,
+    id: 45,
     layout: "bullets",
     title: "COLLECT REFERENCES",
     items: [{"text": "21st.dev has lots of UI components for AI agents", "level": 0}, {"text": "Usability patterns", "level": 0}, {"text": "Visual design references", "level": 0}, {"text": "Competitive analysis", "level": 0}, {"text": "INPUTS > ENVIRONMENT > ITERATE > UNDERSTAND > DEBUG", "level": 0}],
@@ -440,7 +432,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 47,
+    id: 46,
     layout: "diagram",
     title: "GENERATING DESIGNS",
     items: [{"text": "Google’s Stitch", "level": 0}, {"text": "(Currently much more limited than code gen)", "level": 0}, {"text": "INPUTS > ENVIRONMENT > ITERATE > UNDERSTAND > DEBUG", "level": 0}],
@@ -449,7 +441,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 48,
+    id: 47,
     layout: "diagram",
     title: "GENERATING DESIGNS",
     items: [{"text": "Figma Design", "level": 0}, {"text": "Figma’s “Prompt to edit” alpha (different from Figma Make)", "level": 0}, {"text": "INPUTS > ENVIRONMENT > ITERATE > UNDERSTAND > DEBUG", "level": 0}],
@@ -458,7 +450,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 49,
+    id: 48,
     layout: "section",
     title: "Where do we go from here?",
     items: [],
@@ -467,7 +459,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 50,
+    id: 49,
     layout: "image",
     title: "Peter Thiel, Zero to One",
     items: [],
@@ -476,7 +468,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 51,
+    id: 50,
     layout: "bullets",
     title: "Data dependency, quality",
     items: [{"text": "Ethical sourcing, user privacy", "level": 0}, {"text": "Overfitting, bias", "level": 0}, {"text": "Model transparency, Explainability, interpretability", "level": 0}, {"text": "DATA ISSUES", "level": 0}],
@@ -485,7 +477,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 52,
+    id: 51,
     layout: "bullets",
     title: "SECOND-ORDER EFFECTS",
     items: [{"text": "Ethics of applications (predictive policing, autonomous weapons)", "level": 0}, {"text": "Computational power (training, data centers)", "level": 0}, {"text": "Social upheaval, job loss", "level": 0}],
@@ -494,7 +486,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 53,
+    id: 52,
     layout: "prose",
     title: "JOB DISPLACEMENT: WHAT THE 2026 DATA SHOWS",
     items: [],
@@ -504,7 +496,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 54,
+    id: 53,
     layout: "image",
     title: "Typecast, workslop, and learning",
     items: [],
@@ -513,7 +505,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 55,
+    id: 54,
     layout: "image",
     title: "Oxford word of the year (shortlist)",
     items: [{"text": "BEWARE OF SLOP", "level": 0}],
@@ -522,7 +514,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 56,
+    id: 55,
     layout: "image",
     title: "WE LIVE IN THE SLOP NOW",
     items: [],
@@ -531,7 +523,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 57,
+    id: 56,
     layout: "quote-card",
     title: "Ted Chiang, New Yorker",
     items: [],
@@ -540,7 +532,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 58,
+    id: 57,
     layout: "image",
     title: "SO IS THIS A BUBBLE?",
     items: [],
@@ -549,7 +541,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 59,
+    id: 58,
     layout: "diagram",
     title: "SO IS THIS A BUBBLE?",
     items: [{"text": "Marc Andreessen, 8/20/2011", "level": 0}, {"text": "Fortune, 10/7/2025", "level": 0}],
@@ -558,7 +550,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 60,
+    id: 59,
     layout: "timeline",
     title: "SO IS THIS A BUBBLE?",
     items: [{"text": "11/12: Jensen resigned ($166)", "level": 0}, {"text": "10/29: Alice Huang/Megaspeed scandal ($213)", "level": 0}, {"text": "11/17: Quarterly earnings ($156)", "level": 0}, {"text": "11/17: Quarterly earnings ($156)", "level": 0}, {"text": "11/20: Fear and panic ($125)", "level": 0}, {"text": "11/23: Jensen reinstated ($165)", "level": 0}, {"text": "12/2 (Today): Testifying in Congress", "level": 0}, {"text": "11/11: Affair 2 with subordinate ($173)", "level": 0}],
@@ -567,7 +559,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 61,
+    id: 60,
     layout: "prose",
     title: "Bloomberg, 2025",
     items: [],
@@ -577,7 +569,7 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 62,
+    id: 61,
     layout: "section",
     title: "What happens after a bubble?",
     items: [{"text": "Now is the time for dreamers", "level": 0}],
@@ -586,21 +578,12 @@ export const slides: Slide[] = [
     links: [],
   },
   {
-    id: 63,
+    id: 62,
     layout: "quote",
     title: "Abraham Lincoln",
     items: [{"text": "“The best way to predict your future is to create it.”", "level": 0}],
     images: [],
     notes: "",
-    links: [],
-  },
-  {
-    id: 64,
-    layout: "closing",
-    title: "Submit final project 3:",
-    items: [{"text": "15 minute presentation", "level": 0}, {"text": "case write-up that summarizes the team’s work", "level": 0}, {"text": "Content:", "level": 0}, {"text": "Opportunity area (background research, industry context, etc)", "level": 0}, {"text": "Problem statement (focus on unmet user needs)", "level": 0}, {"text": "Research findings (user research and synthesis)", "level": 0}, {"text": "Personas + task flows (target users and what they need to do)", "level": 0}, {"text": "Concept (1-3 suggested ideas to address the problem statement)", "level": 0}],
-    images: [],
-    notes: "Introductory studio",
     links: [],
   },
 ];

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { DECK_SUBTITLE, DECK_TITLE, slides, TOTAL_SLIDES } from "./slides";
 import type { Slide } from "./slides";
 import "./index.css";
@@ -23,6 +23,35 @@ function useHashIndex() {
   return { index, go };
 }
 
+function SlideShell({
+  reverse,
+  title,
+  titleClass = "h2",
+  children,
+}: {
+  reverse: boolean;
+  title?: string;
+  titleClass?: "h1" | "h2" | "brand-hero";
+  children?: ReactNode;
+}) {
+  return (
+    <article className={`slide ${reverse ? "reverse" : ""}`}>
+      {title ? (
+        <header className="slide-head">
+          {titleClass === "h1" ? (
+            <h1 className="h1">{title}</h1>
+          ) : titleClass === "brand-hero" ? (
+            <h1 className="brand-hero">{title}</h1>
+          ) : (
+            <h2 className="h2">{title}</h2>
+          )}
+        </header>
+      ) : null}
+      {children ? <div className="slide-body">{children}</div> : null}
+    </article>
+  );
+}
+
 function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
   const hasImages = slide.images.length > 0;
   const showSplit =
@@ -34,19 +63,19 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
 
   if (slide.layout === "title") {
     return (
-      <article className={`slide layout-title ${reverse ? "reverse" : ""}`}>
-        <p className="kicker">Introductory studio</p>
-        <h1 className="brand-hero">{DECK_TITLE}</h1>
+      <SlideShell
+        reverse={reverse}
+        title={DECK_TITLE}
+        titleClass="brand-hero"
+      >
         <p className="lede">{slide.items[0]?.text ?? DECK_SUBTITLE}</p>
-      </article>
+      </SlideShell>
     );
   }
 
   if (slide.layout === "section") {
     return (
-      <article className={`slide layout-section ${reverse ? "reverse" : ""}`}>
-        <p className="kicker">Section</p>
-        <h1 className="h1">{slide.title}</h1>
+      <SlideShell reverse={reverse} title={slide.title} titleClass="h1">
         {slide.items[0] && <p className="lede">{slide.items[0].text}</p>}
         {hasImages && (
           <div className="media-row single">
@@ -55,15 +84,14 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             ))}
           </div>
         )}
-      </article>
+      </SlideShell>
     );
   }
 
   if (slide.layout === "quote" || slide.layout === "quote-card") {
     return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>
+      <SlideShell reverse={reverse} title={slide.title} titleClass="h2">
         <div className="quote-block">
-          <p className="quote-attrib">{slide.title}</p>
           <h1 className="h1">
             {slide.items[0]?.text ??
               "“The best way to predict your future is to create it.”"}
@@ -76,15 +104,13 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             ))}
           </div>
         )}
-      </article>
+      </SlideShell>
     );
   }
 
   if (slide.layout === "compare" && slide.left && slide.right) {
     return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>
-        <p className="kicker">Two poles</p>
-        <h2 className="h2">{slide.title}</h2>
+      <SlideShell reverse={reverse} title={slide.title}>
         <div className="compare">
           {[slide.left, slide.right].map((pane) => (
             <div className="compare-pane" key={pane.label}>
@@ -98,29 +124,25 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             </div>
           ))}
         </div>
-      </article>
+      </SlideShell>
     );
   }
 
   if (slide.layout === "cloud") {
     return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>
-        <p className="kicker">Vocabulary</p>
-        <h2 className="h2">{slide.title}</h2>
+      <SlideShell reverse={reverse} title={slide.title}>
         <div className="cloud">
           {slide.items.map((it) => (
             <span key={it.text}>{it.text}</span>
           ))}
         </div>
-      </article>
+      </SlideShell>
     );
   }
 
   if (slide.layout === "quiz") {
     return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>
-        <p className="kicker">Warm-up</p>
-        <h2 className="h2">{slide.title}</h2>
+      <SlideShell reverse={reverse} title={slide.title}>
         <div className="quiz">
           {slide.items.map((it) => (
             <button type="button" key={it.text}>
@@ -128,7 +150,7 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             </button>
           ))}
         </div>
-      </article>
+      </SlideShell>
     );
   }
 
@@ -138,9 +160,7 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
       (i) => i.kind === "yes" || i.kind === "maybe",
     );
     return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>
-        <p className="kicker">Judgment call</p>
-        <h2 className="h2">{slide.title}</h2>
+      <SlideShell reverse={reverse} title={slide.title}>
         <div className="checklist">
           <div className="checklist-col">
             <h3>Skip vibe coding</h3>
@@ -163,15 +183,13 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             ))}
           </div>
         </div>
-      </article>
+      </SlideShell>
     );
   }
 
   if (slide.layout === "phases") {
     return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>
-        <p className="kicker">History</p>
-        <h2 className="h2">{slide.title}</h2>
+      <SlideShell reverse={reverse} title={slide.title}>
         <div className="phases">
           {slide.items
             .filter(
@@ -189,15 +207,13 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
               </div>
             ))}
         </div>
-      </article>
+      </SlideShell>
     );
   }
 
   if (slide.layout === "callout") {
     return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>
-        <p className="kicker">Before we start</p>
-        <h2 className="h2">{slide.title}</h2>
+      <SlideShell reverse={reverse} title={slide.title}>
         {slide.items.map((it) => (
           <p className="lede" key={it.text}>
             {it.text}
@@ -207,7 +223,7 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
           <div className="links">
             {slide.links.map((href) => (
               <a key={href} href={href} target="_blank" rel="noreferrer">
-                Open survey link
+                Open link
               </a>
             ))}
           </div>
@@ -219,19 +235,16 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             ))}
           </div>
         )}
-      </article>
+      </SlideShell>
     );
   }
 
   if (slide.layout === "image") {
     return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>
-        {slide.title && (
-          <>
-            <p className="kicker">Figure</p>
-            <h2 className="h2">{slide.title}</h2>
-          </>
-        )}
+      <SlideShell
+        reverse={reverse}
+        title={slide.title || undefined}
+      >
         {slide.items.length > 0 && (
           <ul className="item-list">
             {slide.items.map((it, i) => (
@@ -262,44 +275,21 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             ))}
           </div>
         )}
-      </article>
-    );
-  }
-
-  if (slide.layout === "closing") {
-    return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>
-        <p className="kicker">Assignment</p>
-        <h2 className="h2">{slide.title || "Final project 3"}</h2>
-        <ul className="item-list">
-          {slide.items.map((it, i) => (
-            <li
-              key={`${it.text}-${i}`}
-              className={it.level ? `lvl-${it.level}` : undefined}
-            >
-              {it.text}
-            </li>
-          ))}
-        </ul>
-      </article>
+      </SlideShell>
     );
   }
 
   if (slide.layout === "prose") {
     const body = (
-      <>
-        <p className="kicker">Deep dive</p>
-        <h2 className="h2">{slide.title}</h2>
-        <div className="prose">
-          {(slide.paragraphs ?? []).map((p, i) => (
-            <p key={i}>{p}</p>
-          ))}
-        </div>
-      </>
+      <div className="prose">
+        {(slide.paragraphs ?? []).map((p, i) => (
+          <p key={i}>{p}</p>
+        ))}
+      </div>
     );
     if (hasImages) {
       return (
-        <article className={`slide ${reverse ? "reverse" : ""}`}>
+        <SlideShell reverse={reverse} title={slide.title}>
           <div className="split-media">
             <div className="copy">{body}</div>
             <div
@@ -310,11 +300,13 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
               ))}
             </div>
           </div>
-        </article>
+        </SlideShell>
       );
     }
     return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>{body}</article>
+      <SlideShell reverse={reverse} title={slide.title}>
+        {body}
+      </SlideShell>
     );
   }
 
@@ -333,11 +325,9 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
 
   if (showSplit) {
     return (
-      <article className={`slide ${reverse ? "reverse" : ""}`}>
+      <SlideShell reverse={reverse} title={slide.title}>
         <div className="split-media">
           <div className="copy">
-            <p className="kicker">Lecture</p>
-            <h2 className="h2">{slide.title}</h2>
             {list}
             {slide.links.length > 0 && (
               <div className="links">
@@ -357,14 +347,12 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             ))}
           </div>
         </div>
-      </article>
+      </SlideShell>
     );
   }
 
   return (
-    <article className={`slide ${reverse ? "reverse" : ""}`}>
-      <p className="kicker">Lecture</p>
-      <h2 className="h2">{slide.title}</h2>
+    <SlideShell reverse={reverse} title={slide.title}>
       {list}
       {hasImages && (
         <div
@@ -384,7 +372,7 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
           ))}
         </div>
       )}
-    </article>
+    </SlideShell>
   );
 }
 
