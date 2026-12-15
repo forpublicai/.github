@@ -11,11 +11,12 @@ npm run dev
 
 ## Navigate
 
-- **← / →** or **Space** — previous / next
-- **N** — speaker notes
-- **O** — overview grid
-- Tap left/right half on mobile, or swipe
+Keyboard shortcuts work without on-screen chrome: **← / →** or **Space**, **N** for notes (only when a slide has notes), **O** for the side outline. Swipe on touch. Arrow buttons remain in the corner.
+
+## Design
+
+Black text on white, single geometric sans (**Outfit**), minimal UI. Figures use `object-fit: contain` so heads and diagrams are not cropped.
 
 ## Source
 
-Content and figures come from `Lecture 12 (2026).pptx`. Layout, typography, and pacing are redesigned for the browser; wording follows the source talk.
+Content and figures come from `Lecture 12 (2026).pptx`. Layout and pacing are redesigned for the browser; wording follows the source talk.

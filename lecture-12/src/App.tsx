@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { DECK_SUBTITLE, DECK_TITLE, slides, TOTAL_SLIDES } from "./slides";
 import type { Slide } from "./slides";
 import "./index.css";
@@ -65,7 +65,8 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
         <div className="quote-block">
           <p className="quote-attrib">{slide.title}</p>
           <h1 className="h1">
-            {slide.items[0]?.text ?? "“The best way to predict your future is to create it.”"}
+            {slide.items[0]?.text ??
+              "“The best way to predict your future is to create it.”"}
           </h1>
         </div>
         {hasImages && (
@@ -87,19 +88,16 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
         <div className="compare">
           {[slide.left, slide.right].map((pane) => (
             <div className="compare-pane" key={pane.label}>
-              {pane.image && <img src={pane.image} alt="" />}
+              {pane.image && (
+                <div className="fig">
+                  <img src={pane.image} alt="" />
+                </div>
+              )}
               <strong>{pane.label}</strong>
               <p>{pane.detail}</p>
             </div>
           ))}
         </div>
-        {hasImages && (
-          <div className="media-row">
-            {slide.images.slice(0, 2).map((src) => (
-              <img key={src} src={src} alt="" />
-            ))}
-          </div>
-        )}
       </article>
     );
   }
@@ -110,10 +108,8 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
         <p className="kicker">Vocabulary</p>
         <h2 className="h2">{slide.title}</h2>
         <div className="cloud">
-          {slide.items.map((it, i) => (
-            <span key={it.text} style={{ animationDelay: `${i * 30}ms` }}>
-              {it.text}
-            </span>
+          {slide.items.map((it) => (
+            <span key={it.text}>{it.text}</span>
           ))}
         </div>
       </article>
@@ -138,7 +134,9 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
 
   if (slide.layout === "checklist") {
     const no = slide.items.filter((i) => i.kind === "no");
-    const yes = slide.items.filter((i) => i.kind === "yes" || i.kind === "maybe");
+    const yes = slide.items.filter(
+      (i) => i.kind === "yes" || i.kind === "maybe",
+    );
     return (
       <article className={`slide ${reverse ? "reverse" : ""}`}>
         <p className="kicker">Judgment call</p>
@@ -148,7 +146,7 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             <h3>Skip vibe coding</h3>
             {no.map((it) => (
               <div className="check no" key={it.text}>
-                <span className="mark" />
+                <span className="mark">No</span>
                 <span>{it.text}</span>
               </div>
             ))}
@@ -157,7 +155,9 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             <h3>Good fit</h3>
             {yes.map((it) => (
               <div className={`check ${it.kind ?? "yes"}`} key={it.text}>
-                <span className="mark" />
+                <span className="mark">
+                  {it.kind === "maybe" ? "Maybe" : "Yes"}
+                </span>
                 <span>{it.text}</span>
               </div>
             ))}
@@ -174,10 +174,17 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
         <h2 className="h2">{slide.title}</h2>
         <div className="phases">
           {slide.items
-            .filter((it) => /^\d/.test(it.text) || it.text.includes("winter") || it.text.includes("Not enough"))
+            .filter(
+              (it) =>
+                /^\d/.test(it.text) ||
+                it.text.includes("winter") ||
+                it.text.includes("Not enough"),
+            )
             .map((it, i) => (
-              <div className="phase" key={it.text} style={{ animationDelay: `${i * 40}ms` }}>
-                <div className="phase-num">{String(i + 1).padStart(2, "0")}</div>
+              <div className="phase" key={it.text}>
+                <div className="phase-num">
+                  {String(i + 1).padStart(2, "0")}
+                </div>
                 <div>{it.text}</div>
               </div>
             ))}
@@ -231,7 +238,6 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
               <li
                 key={`${it.text}-${i}`}
                 className={it.level ? `lvl-${it.level}` : undefined}
-                style={{ animationDelay: `${i * 35}ms` }}
               >
                 {it.text}
               </li>
@@ -239,7 +245,9 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
           </ul>
         )}
         {hasImages && (
-          <div className={`media-row ${slide.images.length === 1 ? "single" : ""}`}>
+          <div
+            className={`media-row ${slide.images.length === 1 ? "single" : ""}`}
+          >
             {slide.images.map((src) => (
               <img key={src} src={src} alt="" />
             ))}
@@ -268,7 +276,6 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
             <li
               key={`${it.text}-${i}`}
               className={it.level ? `lvl-${it.level}` : undefined}
-              style={{ animationDelay: `${i * 30}ms` }}
             >
               {it.text}
             </li>
@@ -285,9 +292,7 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
         <h2 className="h2">{slide.title}</h2>
         <div className="prose">
           {(slide.paragraphs ?? []).map((p, i) => (
-            <p key={i} style={{ animationDelay: `${i * 25}ms` }}>
-              {p}
-            </p>
+            <p key={i}>{p}</p>
           ))}
         </div>
       </>
@@ -297,7 +302,9 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
         <article className={`slide ${reverse ? "reverse" : ""}`}>
           <div className="split-media">
             <div className="copy">{body}</div>
-            <div className={`media-row ${slide.images.length === 1 ? "single" : ""}`}>
+            <div
+              className={`media-row ${slide.images.length === 1 ? "single" : ""}`}
+            >
               {slide.images.slice(0, 3).map((src) => (
                 <img key={src} src={src} alt="" />
               ))}
@@ -306,17 +313,17 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
         </article>
       );
     }
-    return <article className={`slide ${reverse ? "reverse" : ""}`}>{body}</article>;
+    return (
+      <article className={`slide ${reverse ? "reverse" : ""}`}>{body}</article>
+    );
   }
 
-  // default: bullets / diagram / steps / timeline / media
   const list = (
     <ul className="item-list">
       {slide.items.map((it, i) => (
         <li
           key={`${it.text}-${i}`}
           className={it.level ? `lvl-${it.level}` : undefined}
-          style={{ animationDelay: `${i * 30}ms` }}
         >
           {it.text}
         </li>
@@ -342,7 +349,9 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
               </div>
             )}
           </div>
-          <div className={`media-row ${slide.images.length === 1 ? "single" : ""}`}>
+          <div
+            className={`media-row ${slide.images.length === 1 ? "single" : ""}`}
+          >
             {slide.images.slice(0, 4).map((src) => (
               <img key={src} src={src} alt="" />
             ))}
@@ -358,7 +367,9 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
       <h2 className="h2">{slide.title}</h2>
       {list}
       {hasImages && (
-        <div className={`media-row ${slide.images.length === 1 ? "single" : ""}`}>
+        <div
+          className={`media-row ${slide.images.length === 1 ? "single" : ""}`}
+        >
           {slide.images.map((src) => (
             <img key={src} src={src} alt="" />
           ))}
@@ -383,11 +394,11 @@ export default function App() {
   const [overview, setOverview] = useState(false);
   const [reverse, setReverse] = useState(false);
   const slide = slides[index];
+  const hasNotes = Boolean(slide.notes?.trim());
 
-  const progress = useMemo(
-    () => ((index + 1) / TOTAL_SLIDES) * 100,
-    [index],
-  );
+  useEffect(() => {
+    if (!hasNotes) setNotesOpen(false);
+  }, [hasNotes, index]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -403,18 +414,18 @@ export default function App() {
         go(0);
       } else if (e.key === "End") {
         go(TOTAL_SLIDES - 1);
-      } else if (e.key === "n" || e.key === "N") {
+      } else if ((e.key === "n" || e.key === "N") && hasNotes) {
         setNotesOpen((v) => !v);
-      } else if (e.key === "o" || e.key === "O" || e.key === "Escape") {
-        if (e.key === "Escape" && overview) setOverview(false);
-        else if (e.key !== "Escape") setOverview((v) => !v);
+      } else if (e.key === "o" || e.key === "O") {
+        setOverview((v) => !v);
+      } else if (e.key === "Escape" && overview) {
+        setOverview(false);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [go, index, overview]);
+  }, [go, index, overview, hasNotes]);
 
-  // Touch swipe
   useEffect(() => {
     let x0: number | null = null;
     const start = (e: TouchEvent) => {
@@ -444,62 +455,17 @@ export default function App() {
   }, [go, index]);
 
   return (
-    <div className="deck">
-      <header className="topbar">
-        <div className="brand">
-          <div className="brand-mark">{DECK_TITLE}</div>
-          <div className="brand-sub">{DECK_SUBTITLE}</div>
-        </div>
-        <div className="progress" aria-hidden>
-          <span style={{ width: `${progress}%` }} />
-        </div>
-        <div className="chrome-actions">
-          <button
-            type="button"
-            className={notesOpen ? "active" : undefined}
-            onClick={() => setNotesOpen((v) => !v)}
-            title="Toggle speaker notes (N)"
-          >
-            Notes
-          </button>
-          <button
-            type="button"
-            className={overview ? "active" : undefined}
-            onClick={() => setOverview((v) => !v)}
-            title="Overview (O)"
-          >
-            Overview
-          </button>
-        </div>
-      </header>
-
-      <main className="stage">
-        <SlideView slide={slide} reverse={reverse} />
-      </main>
-
-      {notesOpen && slide.notes && (
-        <aside className="notes-panel">
-          <h3>Speaker notes</h3>
-          <p>{slide.notes}</p>
-        </aside>
-      )}
-      {notesOpen && !slide.notes && (
-        <aside className="notes-panel">
-          <h3>Speaker notes</h3>
-          <p>No notes on this slide — content is on the face of the deck.</p>
-        </aside>
-      )}
-
+    <div className={`deck ${overview ? "with-overview" : ""}`}>
       {overview && (
-        <div className="overview">
-          <div className="overview-grid">
+        <aside className="overview-drawer" aria-label="Slide outline">
+          <h2>Outline</h2>
+          <div className="overview-list">
             {slides.map((s, i) => (
               <button
                 type="button"
                 key={s.id}
-                className={`overview-tile ${i === index ? "current" : ""}`}
+                className={`overview-item ${i === index ? "current" : ""}`}
                 onClick={() => {
-                  setOverview(false);
                   setReverse(i < index);
                   go(i);
                 }}
@@ -509,37 +475,74 @@ export default function App() {
               </button>
             ))}
           </div>
-        </div>
+        </aside>
       )}
 
-      <footer className="footer-nav">
-        <div className="hint">← → · Space · N notes · O overview</div>
-        <div className="counter">
-          {index + 1} / {TOTAL_SLIDES}
-        </div>
-        <div className="nav-btns">
-          <button
-            type="button"
-            aria-label="Previous slide"
-            onClick={() => {
-              setReverse(true);
-              go(index - 1);
-            }}
-          >
-            ←
-          </button>
-          <button
-            type="button"
-            aria-label="Next slide"
-            onClick={() => {
-              setReverse(false);
-              go(index + 1);
-            }}
-          >
-            →
-          </button>
-        </div>
-      </footer>
+      <div className="deck-main">
+        <header className="topbar">
+          <div className="brand">
+            <div className="brand-mark">{DECK_TITLE}</div>
+            <div className="brand-sub">{DECK_SUBTITLE}</div>
+          </div>
+          <div className="chrome-actions">
+            {hasNotes && (
+              <button
+                type="button"
+                className={notesOpen ? "active" : undefined}
+                onClick={() => setNotesOpen((v) => !v)}
+              >
+                Notes
+              </button>
+            )}
+            <button
+              type="button"
+              className={overview ? "active" : undefined}
+              onClick={() => setOverview((v) => !v)}
+            >
+              Outline
+            </button>
+            <div className="counter">
+              {index + 1}/{TOTAL_SLIDES}
+            </div>
+          </div>
+        </header>
+
+        <main className="stage">
+          <SlideView slide={slide} reverse={reverse} />
+        </main>
+
+        {notesOpen && hasNotes && (
+          <aside className="notes-panel">
+            <h3>Notes</h3>
+            <p>{slide.notes}</p>
+          </aside>
+        )}
+
+        <footer className="footer-nav">
+          <div className="nav-btns">
+            <button
+              type="button"
+              aria-label="Previous slide"
+              onClick={() => {
+                setReverse(true);
+                go(index - 1);
+              }}
+            >
+              ←
+            </button>
+            <button
+              type="button"
+              aria-label="Next slide"
+              onClick={() => {
+                setReverse(false);
+                go(index + 1);
+              }}
+            >
+              →
+            </button>
+          </div>
+        </footer>
+      </div>
     </div>
   );
 }
