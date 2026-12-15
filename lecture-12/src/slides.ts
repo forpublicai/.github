@@ -42,8 +42,8 @@ export const slides: Slide[] = [
     images: [],
     notes: "",
     links: [],
-    left: {"label": "“Rage against the machines”", "detail": "Luddites, 19th century England", "image": "/media/image25.webp"},
-    right: {"label": "“The singularity is near”", "detail": "Ray Kurzweil — human–AI cyborgs merging into a super species by 2045", "image": "/media/image2.webp"},
+    left: {"label": "“Rage against the machines”", "detail": "Luddites, 19th century England", "image": "/media/image2.webp"},
+    right: {"label": "“The singularity is near”", "detail": "Ray Kurzweil — human–AI cyborgs merging into a super species by 2045", "image": "/media/image25.webp"},
   },
   {
     id: 4,
