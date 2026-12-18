@@ -201,11 +201,8 @@ function SlideView({ slide, reverse }: { slide: Slide; reverse: boolean }) {
                 it.text.includes("winter") ||
                 it.text.includes("Not enough"),
             )
-            .map((it, i) => (
+            .map((it) => (
               <div className="phase" key={it.text}>
-                <div className="phase-num">
-                  {String(i + 1).padStart(2, "0")}
-                </div>
                 <div>{it.text}</div>
               </div>
             ))}
@@ -525,52 +522,6 @@ export default function App() {
           </aside>
         )}
 
-        <footer className="footer-nav">
-          <div className="footer-side footer-side-left">
-            {!isCover && (
-              <button
-                type="button"
-                className={`chrome-min ${overview ? "active" : ""}`}
-                onClick={() => setOverview((v) => !v)}
-              >
-                Outline
-              </button>
-            )}
-          </div>
-          <div className="nav-btns">
-            <button
-              type="button"
-              aria-label="Previous slide"
-              onClick={() => {
-                setReverse(true);
-                go(index - 1);
-              }}
-            >
-              ←
-            </button>
-            <button
-              type="button"
-              aria-label="Next slide"
-              onClick={() => {
-                setReverse(false);
-                go(index + 1);
-              }}
-            >
-              →
-            </button>
-          </div>
-          <div className="footer-side footer-side-right">
-            {hasNotes && (
-              <button
-                type="button"
-                className={`chrome-min ${notesOpen ? "active" : ""}`}
-                onClick={() => setNotesOpen((v) => !v)}
-              >
-                Notes
-              </button>
-            )}
-          </div>
-        </footer>
       </div>
     </div>
   );

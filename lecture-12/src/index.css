@@ -205,6 +205,11 @@ a {
 
 .deck-main.is-inner .stage {
   padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.deck-main.is-cover .stage {
+  padding-bottom: 2rem;
 }
 
 .slide {
@@ -518,20 +523,10 @@ h1,
 }
 
 .phase {
-  display: grid;
-  grid-template-columns: 2.25rem 1fr;
-  gap: 0.85rem;
   padding: 0.65rem 0;
   border-bottom: 1px solid var(--line);
   font-size: var(--text);
   line-height: var(--text-lh);
-}
-
-.phase-num {
-  font-variant-numeric: tabular-nums;
-  color: var(--muted);
-  font-size: var(--meta);
-  font-weight: 500;
 }
 
 .notes-panel {

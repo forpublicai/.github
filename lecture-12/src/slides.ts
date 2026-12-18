@@ -13,14 +13,14 @@ export type Slide = {
 };
 
 export const DECK_TITLE = "All about AI";
-export const DECK_SUBTITLE = "Week 14 · Lecture 12 · December 2, 2026";
+export const DECK_SUBTITLE = "December 2, 2026";
 
 export const slides: Slide[] = [
   {
     id: 1,
     layout: "title",
     title: "All about AI",
-    items: [{"text": "Week 14 · December 2, 2026", "level": 0}],
+    items: [{"text": "December 2, 2026", "level": 0}],
     images: [],
     notes: "",
     links: [],
